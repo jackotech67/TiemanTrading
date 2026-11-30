@@ -1,0 +1,45 @@
+/* GLOBAL STYLING */
+
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+
+
+:root {
+  --color-cream: #EEDFC4;
+  --color-green: #344B3C;
+  --color-oak: #A77B56;
+  --color-sage: #87947D;
+  --color-text: #2B2B2B;
+  --color-white: #FFFFFF;
+  --font-heading: 'Libre Baskerville', serif;
+  --font-body: 'Source Sans 3', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
