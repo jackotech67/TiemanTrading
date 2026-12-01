@@ -1,4 +1,4 @@
-import logoGreen from '../assets/logos/tt-logo-green.png'
+import logoGreen from '../assets/logos/tt-logo-green.webp'
 import './Navbar.css'
 
 function Navbar() {

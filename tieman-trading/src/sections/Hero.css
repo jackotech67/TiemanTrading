@@ -1,6 +1,6 @@
 .hero {
     min-height: 100vh;
-    background-image: url('../assets/hero/hero-background.png');
+    background-image: url('../assets/hero/hero-background.webp');
     background-size: auto 100%;
     background-position: right bottom;
     background-color: var(--color-cream);
@@ -54,6 +54,16 @@
     text-transform: uppercase;
     letter-spacing: 2px;
     margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.featured-pieces h2::after {
+    content: '';
+    width: 150px;
+    height: 1.5px;
+    background-color: var(--color-green);
 }
 
 .featured-cards {
@@ -85,5 +95,89 @@
 }
 
 .featured-card:hover {
-    transform: translate(-4px);
+    transform: scale(1.1);
+}
+
+/* TABLET */ 
+
+@media (min-width: 768px) and (max-width: 1366px) and (orientation: portrait) {
+    .navbar {
+        background-color: var(--color-cream);
+        position: relative;
+    }
+    
+    .hero {
+        min-height: auto;
+        background-image: none;
+    }
+
+    .hero::before {
+        content: '';
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        background-image: url('../assets/hero/hero-background.webp');
+        background-size: contain;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .hero-content {
+        width: 100%;
+        min-height: auto;
+        padding: 48px 8%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero-button {
+        align-self: center;
+        font-size: 22px;
+        pad: 16px 36px;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+
+    .hero-content p {
+        font-size: 24px;
+        max-width: 500px;
+    }
+
+    .featured-pieces h2 {
+        font-size: 26px;
+        letter-spacing: 5px;
+        margin-top: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 24px;
+    }
+
+    .featured-pieces h2::before,
+    .featured-pieces h2::after {
+        content: '';
+        width: 150px;
+        height: 1.5px;
+        background-color: var(--color-green);
+    }
+
+    .featured-cards {
+        gap: 40px;
+        margin-top: 40px;
+        justify-content: center;
+    }
+
+    .featured-card {
+        width: 220px;
+    }
+
+    .featured-card img {
+        height: 150px;
+    }
+
+    .featured-card h3 {
+        font-size: 24px;
+    }
 }

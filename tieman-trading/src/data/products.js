@@ -1,21 +1,21 @@
-import towelRack0 from '../assets/products/towel-rack/towel-rack-0.png'
-import towelRack45 from '../assets/products/towel-rack/towel-rack-45.png'
-import towelRack90 from '../assets/products/towel-rack/towel-rack-90.png'
+import towelRack0 from '../assets/products/towel-rack/towel-rack-0.webp'
+import towelRack45 from '../assets/products/towel-rack/towel-rack-45.webp'
+import towelRack90 from '../assets/products/towel-rack/towel-rack-90.webp'
 
-import smallTable0 from '../assets/products/small-table/small-table-0.png'
-import smallTable45 from '../assets/products/small-table/small-table-45.png'
-import smallTable90 from '../assets/products/small-table/small-table-90.png'
+import smallTable0 from '../assets/products/small-table/small-table-0.webp'
+import smallTable45 from '../assets/products/small-table/small-table-45.webp'
+import smallTable90 from '../assets/products/small-table/small-table-90.webp'
 
-import lazySusan from '../assets/products/lazy-susan/lazy-susan.png'
+import lazySusan from '../assets/products/lazy-susan/lazy-susan.webp'
 
-import planter0 from '../assets/products/planter/planter-0.png'
-import planter45 from '../assets/products/planter/planter-45.png'
+import planter0 from '../assets/products/planter/planter-0.webp'
+import planter45 from '../assets/products/planter/planter-45.webp'
 
-import plantFeature from '../assets/products/plant-feature/plant-feature.png'
+import plantFeature from '../assets/products/plant-feature/plant-feature.webp'
 
-import wineRack0 from '../assets/products/wine-rack/wine-rack-0.png'
-import wineRack45 from '../assets/products/wine-rack/wine-rack-45.png'
-import wineRack90 from '../assets/products/wine-rack/wine-rack-90.png'
+import wineRack0 from '../assets/products/wine-rack/wine-rack-0.webp'
+import wineRack45 from '../assets/products/wine-rack/wine-rack-45.webp'
+import wineRack90 from '../assets/products/wine-rack/wine-rack-90.webp'
 
 export const products = [
     {

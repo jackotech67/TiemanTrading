@@ -1,6 +1,6 @@
 import './Hero.css'
-import towelRack from '../assets/hero/featured-towel-rack-nobackground.png'
-import smallTable from '../assets/hero/featured-small-table-nobackground.png'
+import towelRack from '../assets/hero/featured-towel-rack-nobackground.webp'
+import smallTable from '../assets/hero/featured-small-table-nobackground.webp'
 
 function Hero() {
     return (

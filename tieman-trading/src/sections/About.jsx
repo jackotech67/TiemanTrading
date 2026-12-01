@@ -1,11 +1,14 @@
-import woodworkImage from '../assets/about/about-woodwork-placeholder.png'
+import woodworkImage from '../assets/about/about-woodwork-placeholder.webp'
 import './About.css'
 
 function About() {
     return (
         <section className='about' id='about'>
             <div className='about-image'>
-                <img src={woodworkImage} alt="Hands use planer to shape wine barrel timber" />
+                <img
+                    loading='lazy' 
+                    src={woodworkImage} alt="Hands use planer to shape wine barrel timber" 
+                />
             </div>
 
             <div className='about-content'>

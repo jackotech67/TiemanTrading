@@ -1,4 +1,4 @@
-import logoCream from '../assets/logos/tt-logo-cream.png'
+import logoCream from '../assets/logos/tt-logo-cream.webp'
 import './Footer.css'
 
 function Footer() {
@@ -7,7 +7,11 @@ function Footer() {
             <div className="footer-logo">
                 <div className="footer-emblem">
                     <span></span>
-                    <img src={logoCream} alt="logo" />
+                    <img 
+                        loading='lazy'
+                        src={logoCream} 
+                        alt="logo" 
+                    />
                     <span></span>
                 </div>
                 <h2>Tieman Trading</h2>

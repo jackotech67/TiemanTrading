@@ -9,7 +9,8 @@ function ProductCard({ product, onSelect, isSelected }) {
         >
             <div className="product-image">
                 {product.image.length > 0 ? (
-                    <img 
+                    <img
+                        loading='lazy' 
                         src={product.image[0]} 
                         alt={product.name} 
                     />

@@ -12,6 +12,7 @@ function ProductDetails({ product, onClose, selectedColumn, isTopRow }) {
             <div className="product-details-image">
                 {product.image.length > 0 ? (
                     <img
+                        loading='lazy'
                         src={product.image[imageIndex]}
                         alt={product.name}
                     />
