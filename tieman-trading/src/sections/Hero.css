@@ -102,8 +102,15 @@
 
 @media (min-width: 768px) and (max-width: 1366px) and (orientation: portrait) {
     .navbar {
-        background-color: var(--color-cream);
+        background-color: transparent;
         position: relative;
+        padding-left: 80px;
+        padding-right: 80px;
+    }
+
+    .navbar-logo {
+        font-size: 28px;
+        line-height: 1;
     }
     
     .hero {
@@ -115,10 +122,10 @@
         content: '';
         display: block;
         width: 100%;
-        aspect-ratio: 16 / 9;
-        background-image: url('../assets/hero/hero-background.webp');
-        background-size: contain;
-        background-position: center;
+        aspect-ratio: 16/9;
+        background-image: url('../assets/hero/responsive-hero-background.webp');
+        background-size: cover;
+        background-position: center 80%;
         background-repeat: no-repeat;
     }
 
@@ -142,13 +149,16 @@
 
     .hero-content p {
         font-size: 24px;
-        max-width: 500px;
+        max-width: 600px;
+    }
+
+    .featured-pieces {
+        margin-top: 32pxpx;
     }
 
     .featured-pieces h2 {
         font-size: 26px;
         letter-spacing: 5px;
-        margin-top: 10px;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -165,7 +175,7 @@
 
     .featured-cards {
         gap: 40px;
-        margin-top: 40px;
+        margin-top: 24px;
         justify-content: center;
     }
 

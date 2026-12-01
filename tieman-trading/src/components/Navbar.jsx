@@ -5,7 +5,7 @@ function Navbar() {
     return (
         <nav className="navbar">
             <a href="#" className="navbar-logo">
-                <img src={logoGreen} alt="logo" className='navbar-logo' />
+                <img src={logoGreen} alt="logo" />
                 Tieman Trading
             </a>
 
