@@ -1,6 +1,8 @@
-import './Hero.css'
+import ProductCard from '../components/ProductCard'
+import { products } from '../data/products'
 import towelRack from '../assets/hero/featured-towel-rack-nobackground.webp'
 import smallTable from '../assets/hero/featured-small-table-nobackground.webp'
+import './Hero.css'
 
 function Hero() {
     return (
@@ -31,6 +33,24 @@ function Hero() {
                             <img src={smallTable} alt="Small Table" />
                             <h3>Small Table</h3>
                         </a>
+                    </div>
+
+                    <div className="featured-cards-responsive">
+                        {products
+                            .filter(product => 
+                                ['Towel Rack', 'Small Table'].includes(product.name)
+                            )
+                            .map(product => (
+                                <ProductCard
+                                    key={product.id}
+                                    product={product}
+                                    onSelect={() => {
+                                        window.location.hash = 'collection'
+                                    }}
+                                    isSelected={false}
+                                />
+                            ))
+                        }
                     </div>
                 </div>
             </div>
