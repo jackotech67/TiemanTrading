@@ -1,0 +1,256 @@
+@media (max-width: 767px) {
+
+    /* Navbar */
+
+    .navbar {
+        position: relative;
+        padding: 16px 5%;
+        background-color: var(--color-cream);
+    }
+
+    .navbar-logo {
+        font-size: 20px;
+    }
+
+    .navbar-toggle {
+        display: block;
+        background: none;
+        border: none;
+        color: var(--color-green);
+        font-size: 28px;
+        cursor: pointer;
+    }
+
+    .navbar-links {
+        display: none;
+    }
+
+    .navbar-links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: rgba(238, 223, 196, 0.85);
+        padding: 24px 5%;
+        gap: 20px;
+        align-items: center;
+    }
+
+    /* Hero section */
+
+    .hero {
+        min-height: auto;
+        background-image: none;
+    }
+
+    .hero::before {
+        content: '';
+        display: block;
+        width: 100%;
+        aspect-ratio: 4/3;
+        background-image: url('../assets/hero/responsive-hero-background.webp');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .hero-content {
+        width: 100%;
+        min-height: auto;
+        padding: 32px 5%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+        margin-bottom: 16px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+        margin-bottom: 24px;
+    }
+
+    .hero-button {
+        align-self: center;
+        font-size: 16px;
+        padding: 12px 24px;
+    }
+
+    .featured-cards {
+        display: none;
+    }
+
+    .featured-pieces {
+        margin-top: 32px;
+        width: 100%;
+    }
+
+    .featured-pieces h2 {
+        font-size: 16px;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .featured-pieces h2::before,
+    .featured-pieces h2::after {
+        content: '';
+        width: 40px;
+        height: 1.5px;
+        background-color: var(--color-green);
+    }
+
+    .featured-cards-responsive {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-top: 24px;
+        width: 75%;
+        margin-inline: auto;
+    }
+
+    /* About section */
+
+    .about {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 40px 5%;
+    }
+
+    .about-image {
+        height: 250px;
+    }
+
+    .about-label {
+        font-size: 14px;
+        letter-spacing: 3px;
+        gap: 16px;
+    }
+
+    .about-content h2 {
+        font-size: 32px;
+        margin: 20px 0;
+    }
+
+    .about-content p {
+        font-size: 16px;
+        margin-bottom: 16px;
+    }
+
+    /* Collection section */
+
+    .collection > .collection-grid,
+    .collection > .product-details {
+        display: none;
+    }
+
+    .collection-mobile {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .collection-mobile-item .product-card {
+        width: 85%;
+        margin: 0 auto;
+    }
+
+    .collection-mobile .product-details {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .collection-mobile-item .product-card .product-image {
+        height: 200px;
+    }
+
+    .collection-mobile .product-details-content h2 {
+        font-size: 28px;
+    }
+
+    .collection-mobile .product-details-content p {
+        font-size: 18px;
+    }
+
+    .collection {
+        padding: 48px 5%;
+    }
+
+    .collection-header h2 {
+        font-size: 36px;
+    }
+
+    .collection-label {
+        gap: 15px;
+        letter-spacing: 3px;
+    }
+
+    .collection-label::before,
+    .collection-label::after {
+        width: 40px;
+    }
+    
+    /* Contact section */
+
+    .contact {
+        padding: 48px 10%;
+    }
+
+    .contact-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .contact-field input,
+    .contact-field textarea {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .contact-form button {
+        width: 80%;
+        white-space: nowrap;
+        gap: 12px;
+    }
+
+    .contact h2 {
+        font-size: 36px;
+    }
+
+    .contact-field {
+        margin-bottom: 20px;
+    }
+
+    .contact > p {
+        margin-bottom: 30px;
+    }
+
+    /* Footer section */
+
+    .footer-logo h2 {
+        font-size: 2rem;
+    }
+
+    .footer-logo p {
+        font-size: 0.8rem;
+        letter-spacing: 2px;
+    }
+
+    .footer-links {
+        gap: 16px;
+        margin: 25px 0 30px;
+    }
+
+    .footer-copyright {
+        padding-top: 16px;
+    }
+
+    .footer-copyright p {
+        font-size: 0.75rem;
+        letter-spacing: 1px;
+    }
+}

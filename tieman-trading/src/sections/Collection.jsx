@@ -59,6 +59,27 @@ function Collection() {
                     />
                 ))}
             </div>
+
+            <div className="collection-mobile">
+                {products.map((product) => (
+                    <div className="collection-mobile-item" key={product.id}>
+                        <ProductCard
+                            product={product}
+                            onSelect={setSelectedProduct}
+                            isSelected={selectedProduct?.id === product.id}
+                        />
+
+                        {selectedProduct?.id === product.id && (
+                            <ProductDetails
+                                product={product}
+                                onClose={() => setSelectedProduct(null)}
+                                selectedColumn={1}
+                                isTopRow={true}
+                        />
+                        )}
+                    </div>
+                ))}
+            </div>
         </section>
     )
 }

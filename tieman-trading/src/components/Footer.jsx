@@ -19,10 +19,10 @@ function Footer() {
             </div>
 
             <nav className="footer-links" aria-label='Footer Navigation'>
-                <a href="#Home">Home</a>
-                <a href="#About">About</a>
-                <a href="#Collection">Our Furniture</a>
-                <a href="#Contact">Enquiries</a>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#collection">Our Furniture</a>
+                <a href="#contact">Enquiries</a>
             </nav>
 
             <div className="footer-copyright">

@@ -42,3 +42,7 @@
   width: 30px;
   height: auto;
 }
+
+.navbar-toggle {
+  display: none;
+}

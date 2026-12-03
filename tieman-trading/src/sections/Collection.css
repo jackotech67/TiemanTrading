@@ -49,3 +49,8 @@
 .product-details + .collection-grid {
     margin-top: 24px;
 }
+
+.collection-mobile {
+    display: none;
+}
+
