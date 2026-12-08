@@ -1,8 +1,15 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import './ProductDetails.css'
 
 function ProductDetails({ product, onClose, selectedColumn, isTopRow }) {
     const [imageIndex, setImageIndex] = useState(0)
+
+    useEffect(() => {
+        for (const url of product.image.slice(1)) {
+            const image = new Image()
+            image.src = url
+        }
+    }, [product.image])
 
     return (
         <div
