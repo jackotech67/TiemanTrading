@@ -1,14 +1,16 @@
 import ProductCard from '../components/ProductCard.jsx'
 import ProductDetails from '../components/ProductDetails.jsx'
-import { Fragment, useEffect, useState } from 'react'
+import { Fragment, useEffect, useState, useRef } from 'react'
 import { fetchProducts } from '../data/sanity.js'
 import './Collection.css'
 
-function Collection() {
+function Collection({ featuredSelection }) {
     const [selectedProduct, setSelectedProduct] = useState(null);
 
     const [products, setProducts] = useState([])
     const [status, setStatus] = useState('loading')
+
+    const collectionRef = useRef(null)
 
     useEffect(() => {
         let active = true
@@ -30,6 +32,32 @@ function Collection() {
         }
     }, [])
 
+    useEffect(() => {
+        if (!featuredSelection || status !== 'ready') return
+
+        const product = products.find(
+            (item) => item.name === featuredSelection.name
+        )
+
+        if (product) setSelectedProduct({ ...product })
+    }, [featuredSelection, products, status])
+
+    useEffect(() => {
+        if (!selectedProduct || !collectionRef.current) return
+
+        const panels = collectionRef.current.querySelectorAll('.product-details')
+        const visiblePanel = Array.from(panels).find(
+            (panel) => panel.getClientRects().length > 0
+        )
+
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
+        visiblePanel?.scrollIntoView({
+            behavior: reduceMotion ? 'instant' : 'smooth',
+            block: 'center',
+        })
+    }, [selectedProduct])
+
     const rows = Array.from(
         { length: Math.ceil(products.length / 3) },
         (_, index) => products.slice(index * 3, index * 3 + 3)
@@ -43,7 +71,7 @@ function Collection() {
     const isTopRow = selectedIndex < 3
 
     return (
-        <section className='collection' id='collection'>
+        <section className='collection' id='collection' ref={collectionRef}>
             <div className="collection-header">
                 <div className="collection-label">
                     <span>Our Furniture</span>

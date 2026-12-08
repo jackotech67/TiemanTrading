@@ -26,7 +26,7 @@ export const products = [
     },
     {
         id: 2,
-        name: 'Small Table',
+        name: 'Side Table',
         image: [smallTable0, smallTable45, smallTable90],
         description: 'Crafted from carefully sanded and stained wine barrel staves, showcasing the natural grain and character of the timber.'
     },
