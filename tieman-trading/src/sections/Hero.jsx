@@ -1,7 +1,6 @@
 import ProductCard from '../components/ProductCard'
 import { products } from '../data/products'
 import towelRack from '../assets/hero/featured-towel-rack-nobackground.webp'
-import smallTable from '../assets/hero/featured-small-table-nobackground.webp'
 import './Hero.css'
 
 function Hero({ onSelectFeatured }) {
@@ -24,7 +23,7 @@ function Hero({ onSelectFeatured }) {
                 </a>
 
                 <div className='featured-pieces'>
-                    <h2>Featured Pieces</h2>
+                    <h2>Featured Piece</h2>
                 
                     <div className='featured-cards'>
                         <a 
@@ -39,23 +38,13 @@ function Hero({ onSelectFeatured }) {
                             <h3>Towel Rack</h3>
                         </a>
 
-                        <a 
-                            href="#collection" 
-                            className='featured-card'
-                            onClick={(event) => {
-                                event.preventDefault()
-                                selectFeatured('Side Table')
-                            }}
-                        >
-                            <img src={smallTable} alt="Side Table" />
-                            <h3>Side Table</h3>
-                        </a>
+                        
                     </div>
 
                     <div className="featured-cards-responsive">
                         {products
                             .filter(product => 
-                                ['Towel Rack', 'Side Table'].includes(product.name)
+                                ['Towel Rack'].includes(product.name)
                             )
                             .map(product => (
                                 <ProductCard

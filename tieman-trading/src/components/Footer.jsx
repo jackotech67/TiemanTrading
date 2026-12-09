@@ -14,7 +14,7 @@ function Footer() {
                     />
                     <span></span>
                 </div>
-                <h2>Tieman Trading</h2>
+                <h2>TT Barrel Arts</h2>
                 <p>Handcrafted Barrel Furniture</p>
             </div>
 
@@ -27,7 +27,7 @@ function Footer() {
 
             <div className="footer-copyright">
                 <p>
-                    © {new Date().getFullYear()} Tieman Trading.
+                    © {new Date().getFullYear()} TT Barrel Arts.
                     All Rights Reserved.
                 </p>
             </div>

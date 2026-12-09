@@ -9,7 +9,7 @@ function Navbar() {
         <nav className="navbar">
             <a href="#" className="navbar-logo">
                 <img src={logoGreen} alt="logo" />
-                Tieman Trading
+                TT Barrel Arts
             </a>
 
             <button

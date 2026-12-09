@@ -3,10 +3,12 @@
     /* navbar and hero section */
     
     .navbar {
-        background-color: transparent;
-        position: relative;
-        padding-left: 80px;
-        padding-right: 80px;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background: transparent;
+        z-index: 10;
     }
 
     .navbar-logo {
@@ -23,10 +25,10 @@
         content: '';
         display: block;
         width: 100%;
-        aspect-ratio: 16/9;
+        aspect-ratio: 4/5;
         background-image: url('../assets/hero/responsive-hero-background.webp');
         background-size: cover;
-        background-position: center 80%;
+        background-position: center top;
         background-repeat: no-repeat;
     }
 
@@ -81,7 +83,8 @@
 
     .featured-cards-responsive {
         display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: minmax(0, 400px);
+        justify-content: center;
         gap: 24px;
         margin-top: 42px;
         width: 100%;

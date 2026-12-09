@@ -3,9 +3,12 @@
     /* Navbar */
 
     .navbar {
-        position: relative;
-        padding: 16px 5%;
-        background-color: var(--color-cream);
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background: transparent;
+        z-index: 10;
     }
 
     .navbar-logo {
@@ -27,15 +30,20 @@
 
     .navbar-links.open {
         display: flex;
-        flex-direction: column;
+        flex-direction: row;
+        justify-content: center;
         position: absolute;
-        top: 100%;
+        top: 75%;
         left: 0;
         width: 100%;
-        background-color: rgba(238, 223, 196, 0.85);
+        background-color: transparent;
         padding: 24px 5%;
-        gap: 20px;
+        gap: 50px;
         align-items: center;
+    }
+
+    .navbar-links.open a {
+        font-size: 20px;
     }
 
     /* Hero section */
