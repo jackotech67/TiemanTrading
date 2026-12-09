@@ -13,7 +13,7 @@ function Contact() {
             </p>
 
             <p>
-                Every home an every taste is different. I'm happy to explore ideas and adapt 
+                Every home and every taste is different. I'm happy to explore ideas and adapt 
                 designs around individual requirements, preferences and available spaces. Together, 
                 we can look at the possibilities and create something with its own character.
             </p>
