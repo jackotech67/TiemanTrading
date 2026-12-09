@@ -48,6 +48,10 @@
     margin-bottom: 20px;
 }
 
+.about-content > p:has(+ p) {
+    margin-bottom: 12px;
+}
+
 .about-image img {
     width: 100%;
     height: 100%;

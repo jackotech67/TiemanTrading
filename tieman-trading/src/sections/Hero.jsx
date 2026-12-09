@@ -10,13 +10,13 @@ function Hero({ onSelectFeatured }) {
     return (
         <section className='hero' id='home'>
             <div className='hero-content'>
-                <h1>Handcrafted with Character</h1>
+                <h1>Giving Old Timber a New Life</h1>
 
                 <p>
-                    Unique, durable furniture pieces made from 
-                    wine barrels, bringinging rustic charm and 
-                    timeless style to your home.
+                    Every barrel has a history. I take the character, timber and steel of wine barrels 
+                    and turn them into something new. 
                 </p>
+                
 
                 <a href="#collection" className='hero-button'>
                     Browse Our Range →

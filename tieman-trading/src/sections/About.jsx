@@ -16,19 +16,18 @@ function About() {
                     <span>Our story</span>
                 </div>
 
-                <h2>Made by Hand, Built to last</h2>
+                <h2>A Different Way of Seeing Things</h2>
 
                 <p>Every piece of furniture has it's own story</p>
 
                 <p>
-                    With a love for woodworking and an eye for creativity, 
-                    ordinary materials like aged wine barrels and reclaimed 
-                    timber are given a new purpose.
+                    What others might see as the end of a wine barrel, I see as the beginning 
+                    of something new. 
                 </p>
 
                 <p>
-                    Each piece is handcrafted with care, bringing warmth 
-                    and vintage character into your home.
+                    With a bit of imagination, hands-on craftsmanship and a willingness to try something different, 
+                    timber and metal find a second life in creations that are anything but ordinary.
                 </p>
             </div>
         </section>

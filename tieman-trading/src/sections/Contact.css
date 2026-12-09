@@ -1,7 +1,7 @@
 .contact {
     background-color: var(--color-cream);
     color: var(--color-green);
-    padding: 80px 10%;
+    padding: 48px 10% 80px;
     text-align: center;
 }
 
@@ -15,6 +15,10 @@
     font-size: 1.2rem;
     max-width: 800px;
     margin: 0 auto 40px;
+}
+
+.contact > p:has(+ p) {
+    margin-bottom: 12px;
 }
 
 .contact-form {
@@ -49,7 +53,13 @@
     padding: 12px 16px;
     font-family: var(--font-body);
     font-size: 1rem;
-    color: darkgray;
+    color: #000;
+}
+
+.contact-field input::placeholder, 
+.contact-field textarea::placeholder {
+    color: #757575;
+    opacity: 1;
 }
 
 .contact-field textarea {
@@ -82,7 +92,7 @@
     letter-spacing: 5px;
     font-family: var(--font-body);
     font-weight: 600;
-    margin-bottom: 20px;
+    margin-bottom: 40px;
 }
 
 .contact-label::before,
@@ -91,4 +101,8 @@
     width: 150px;
     height: 2px;
     background-color: currentColor;
+}
+
+.contact button:hover {
+    scale: 1.05;
 }

@@ -15,6 +15,10 @@
         font-size: 28px;
         line-height: 1;
     }
+
+    .navbar-links a {
+        font-size: 20px;
+    }
     
     .hero {
         min-height: auto;
@@ -26,6 +30,7 @@
         display: block;
         width: 100%;
         aspect-ratio: 4/5;
+        height: 75dvh;
         background-image: url('../assets/hero/responsive-hero-background.webp');
         background-size: cover;
         background-position: center top;

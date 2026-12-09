@@ -4,16 +4,23 @@ import './Contact.css'
 function Contact() {
     return (
         <section className='contact' id='contact'>
+            <h2>A Piece That Suits You</h2>
+
+            <p>
+                Have a particular size, shape or style in mind?
+                Or perhaps you have your 
+                own wine barrel that deserves a new lease of life. 
+            </p>
+
+            <p>
+                Every home an every taste is different. I'm happy to explore ideas and adapt 
+                designs around individual requirements, preferences and available spaces. Together, 
+                we can look at the possibilities and create something with its own character.
+            </p>
+
             <div className="contact-label">
                 <span>Contact</span>
             </div>
-
-            <h2>Interested in a custom design?</h2>
-
-            <p>
-                Get in touch to discuss a custom piece, ask a question, 
-                or enquire about one of our existing designs.
-            </p>
 
             <form className='contact-form'>
                 <div className="contact-row">
