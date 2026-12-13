@@ -14,6 +14,8 @@ export async function fetchProducts() {
             "id": _id,
             name,
             description,
+            specifications,
+            price,
             "image": images[defined(asset->url)].asset->url
         }
     `)

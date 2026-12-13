@@ -63,6 +63,10 @@ function ProductDetails({ product, onClose, selectedColumn, isTopRow }) {
 
                 <p>{product.description}</p>
 
+                {product.specifications && <p>{product.specifications}</p>}
+
+                {product.price && <p>{product.price}</p>}
+
                 <a href="#contact">Enquire</a>
             </div>
         </div>
