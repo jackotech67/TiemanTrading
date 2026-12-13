@@ -32,6 +32,19 @@ export const product = defineType({
             type: 'string',
         }),
         defineField({
+            name: 'featured',
+            title: 'Featured',
+            description: 'Tick to open this product from the Featured Piece on the home page.',
+            type: 'boolean',
+            initialValue: false,
+        }),
+        defineField({
+            name: 'featuredImage',
+            title: 'Featured image',
+            description: 'Optional cut-out photo for the home page. Uses the first product photo if empty.',
+            type: 'image',
+        }),
+        defineField({
             name: 'images',
             title: 'Product photos',
             description: 'Put the photo you want on the collection card first.',

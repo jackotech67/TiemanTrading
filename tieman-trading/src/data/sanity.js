@@ -16,6 +16,8 @@ export async function fetchProducts() {
             description,
             specifications,
             price,
+            featured,
+            "featuredImage": featuredImage.asset->url,
             "image": images[defined(asset->url)].asset->url
         }
     `)
@@ -25,5 +27,8 @@ export async function fetchProducts() {
         image: (product.image ?? []).map(
             (url) => `${url}?w=1000&fit=max&auto=format&q=80`
         ),
+        featuredImage: product.featuredImage
+            ? `${product.featuredImage}?w=1000&fit=max&auto=format&q=80`
+            : null,
     }))
 }

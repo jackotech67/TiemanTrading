@@ -1,11 +1,9 @@
 import ProductCard from '../components/ProductCard'
-import { products } from '../data/products'
-import towelRack from '../assets/hero/featured-towel-rack-nobackground.webp'
 import './Hero.css'
 
-function Hero({ onSelectFeatured }) {
-    function selectFeatured(name) {
-        onSelectFeatured({ name })
+function Hero({ featuredProduct, onSelectFeatured }) {
+    function selectFeatured() {
+        onSelectFeatured({})
     }
     return (
         <section className='hero' id='home'>
@@ -22,43 +20,36 @@ function Hero({ onSelectFeatured }) {
                     Browse Our Range →
                 </a>
 
-                <div className='featured-pieces'>
-                    <h2>Featured Piece</h2>
-                
-                    <div className='featured-cards'>
-                        <a 
-                            href="#collection" 
-                            className='featured-card'
-                            onClick={(event) => {
-                                event.preventDefault()
-                                selectFeatured('Towel Rack')
-                            }}
-                        >
-                            <img src={towelRack} alt="Towel Rack" />
-                            <h3>Towel Rack</h3>
-                        </a>
+                {featuredProduct && (
+                    <div className='featured-pieces'>
+                        <h2>Featured Piece</h2>
 
-                        
-                    </div>
-
-                    <div className="featured-cards-responsive">
-                        {products
-                            .filter(product => 
-                                ['Towel Rack'].includes(product.name)
-                            )
-                            .map(product => (
-                                <ProductCard
-                                    key={product.id}
-                                    product={product}
-                                    onSelect={() =>
-                                        selectFeatured(product.name)
-                                    }
-                                    isSelected={false}
+                        <div className='featured-cards'>
+                            <a
+                                href="#collection"
+                                className='featured-card'
+                                onClick={(event) => {
+                                    event.preventDefault()
+                                    selectFeatured()
+                                }}
+                            >
+                                <img
+                                    src={featuredProduct.featuredImage ?? featuredProduct.image[0]}
+                                    alt={featuredProduct.name}
                                 />
-                            ))
-                        }
+                                <h3>{featuredProduct.name}</h3>
+                            </a>
+                        </div>
+
+                        <div className="featured-cards-responsive">
+                            <ProductCard
+                                product={featuredProduct}
+                                onSelect={() => selectFeatured()}
+                                isSelected={false}
+                            />
+                        </div>
                     </div>
-                </div>
+                )}
             </div>
         </section>
     )

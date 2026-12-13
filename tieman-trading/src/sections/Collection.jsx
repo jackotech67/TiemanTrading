@@ -1,42 +1,18 @@
 import ProductCard from '../components/ProductCard.jsx'
 import ProductDetails from '../components/ProductDetails.jsx'
 import { Fragment, useEffect, useState, useRef } from 'react'
-import { fetchProducts } from '../data/sanity.js'
 import './Collection.css'
 
-function Collection({ featuredSelection }) {
+function Collection({ products, status, featuredSelection }) {
     const [selectedProduct, setSelectedProduct] = useState(null);
 
-    const [products, setProducts] = useState([])
-    const [status, setStatus] = useState('loading')
-
     const collectionRef = useRef(null)
-
-    useEffect(() => {
-        let active = true
-
-        fetchProducts()
-            .then((items) => {
-                if (!active) return
-                setProducts(items)
-                setStatus('ready')
-            })
-            .catch((error) => {
-                if (!active) return
-                console.error('Could not load products from Sanity', error)
-                setStatus('error')
-            })
-
-        return () => {
-            active = false
-        }
-    }, [])
 
     useEffect(() => {
         if (!featuredSelection || status !== 'ready') return
 
         const product = products.find(
-            (item) => item.name === featuredSelection.name
+            (item) => item.featured
         )
 
         if (product) setSelectedProduct({ ...product })
