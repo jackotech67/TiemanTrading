@@ -32,6 +32,13 @@ export const product = defineType({
             type: 'string',
         }),
         defineField({
+            name: 'display',
+            title: 'Display product',
+            description: 'Untick to hide this product from the website.',
+            type: 'boolean',
+            initialValue: true,
+        }),
+        defineField({
             name: 'featured',
             title: 'Featured',
             description: 'Tick to open this product from the Featured Piece on the home page.',

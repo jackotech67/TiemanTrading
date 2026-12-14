@@ -10,7 +10,7 @@ const client = createClient({
 
 export async function fetchProducts() {
     const products = await client.fetch(`
-        *[_type == "product"] | order(_createdAt asc) {
+        *[_type == "product" && display != false] | order(_createdAt asc) {
             "id": _id,
             name,
             description,
@@ -30,5 +30,23 @@ export async function fetchProducts() {
         featuredImage: product.featuredImage
             ? `${product.featuredImage}?w=1000&fit=max&auto=format&q=80`
             : null,
+    }))
+}
+
+export async function fetchPastWork() {
+    const items = await client.fetch(`
+        *[_type == "pastWork" && display != false && count(images[defined(asset)]) > 0] | order(_createdAt desc) {
+            "id": _id,
+            name,
+            description,
+            "images": images[defined(asset)].asset->url
+        }
+    `)
+
+    return items.map((item) => ({
+        ...item,
+        images: (item.images ?? [])
+            .filter(Boolean)
+            .map((url) => `${url}?w=1200&fit=max&auto=format&q=80`),
     }))
 }

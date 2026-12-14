@@ -1,5 +1,6 @@
 import ProductCard from '../components/ProductCard.jsx'
 import ProductDetails from '../components/ProductDetails.jsx'
+import PastWork from '../components/PastWork.jsx'
 import { Fragment, useEffect, useState, useRef } from 'react'
 import './Collection.css'
 
@@ -104,6 +105,8 @@ function Collection({ products, status, featuredSelection }) {
                     </div>
                 ))}
             </div>
+
+            {status === 'ready' && <PastWork />}
         </section>
     )
 }
